@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Zakaz Helper</string>
+    <string name="service_description">Автоматически нажимает «Принять» для заказов от 3000 ₸</string>
+</resources>
